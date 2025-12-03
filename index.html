@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ 할 일 관리</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">오늘의 할 일</h1>
+            <p class="subtitle">하나씩 완료해 나가요</p>
+        </header>
+
+        <form class="todo-form" id="todoForm">
+            <input 
+                type="text" 
+                class="todo-input" 
+                id="todoInput" 
+                placeholder="새로운 할 일을 입력하세요..."
+                autocomplete="off"
+            >
+            <button type="submit" class="add-btn">
+                <span class="btn-text">추가</span>
+                <span class="btn-icon">+</span>
+            </button>
+        </form>
+
+        <div class="stats" id="stats">
+            <span class="stat-item">
+                <span class="stat-number" id="totalCount">0</span>
+                <span class="stat-label">전체</span>
+            </span>
+            <span class="stat-item">
+                <span class="stat-number" id="completedCount">0</span>
+                <span class="stat-label">완료</span>
+            </span>
+            <span class="stat-item">
+                <span class="stat-number" id="pendingCount">0</span>
+                <span class="stat-label">남은 일</span>
+            </span>
+        </div>
+
+        <ul class="todo-list" id="todoList">
+            <!-- 할 일 항목들이 여기에 추가됩니다 -->
+        </ul>
+
+        <div class="empty-state" id="emptyState">
+            <div class="empty-icon">📝</div>
+            <p class="empty-text">아직 등록된 할 일이 없어요</p>
+            <p class="empty-subtext">위에서 새로운 할 일을 추가해보세요!</p>
+        </div>
+
+        <div class="loading-state" id="loadingState">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">불러오는 중...</p>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
